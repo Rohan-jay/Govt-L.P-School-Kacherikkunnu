@@ -53,18 +53,6 @@ Open the website in your browser:
 
 http://localhost/project-folder/
 
-Project Structure
-
-project-folder/
-├── assets/
-├── css/
-├── js/
-├── images/
-├── admin/
-├── config/
-├── index.php
-└── README.md
-
 Note: The directory structure may vary depending on the project version.
 
 Developer
