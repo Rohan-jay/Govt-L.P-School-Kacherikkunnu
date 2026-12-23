@@ -1,0 +1,26 @@
+/* SIDEBAR */
+.sidebar {
+  background: #1e293b;
+  color: #cbd5e1;
+  padding: 20px;
+}
+
+.sidebar h3 {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #93c5fd;
+}
+
+.sidebar a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+.sidebar a:hover {
+  background: #334155;
+}
